@@ -7,6 +7,10 @@ package datatlspublickey
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataTlsPublicKey) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataTlsPublicKey) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataTlsPublicKey) validateGetStringAttributeParameters(terraf
 }
 
 func (d *jsiiProxy_DataTlsPublicKey) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataTlsPublicKey) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

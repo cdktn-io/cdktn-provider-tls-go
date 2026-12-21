@@ -7,6 +7,10 @@ package locallysignedcert
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LocallySignedCert) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LocallySignedCert) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LocallySignedCert) validateGetStringMapAttributeParameters(te
 }
 
 func (l *jsiiProxy_LocallySignedCert) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LocallySignedCert) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

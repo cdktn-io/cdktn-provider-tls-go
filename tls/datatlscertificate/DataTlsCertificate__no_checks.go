@@ -7,6 +7,10 @@ package datatlscertificate
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataTlsCertificate) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataTlsCertificate) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataTlsCertificate) validateGetStringAttributeParameters(terr
 }
 
 func (d *jsiiProxy_DataTlsCertificate) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataTlsCertificate) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package privatekey
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_PrivateKey) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_PrivateKey) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_PrivateKey) validateGetStringMapAttributeParameters(terraform
 }
 
 func (p *jsiiProxy_PrivateKey) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_PrivateKey) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

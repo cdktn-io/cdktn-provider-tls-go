@@ -14,6 +14,7 @@ func init() {
 		"@cdktn/provider-tls.ephemeralTlsPrivateKey.EphemeralTlsPrivateKey",
 		reflect.TypeOf((*EphemeralTlsPrivateKey)(nil)).Elem(),
 		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "addDependsOn", GoMethod: "AddDependsOn"},
 			_jsii_.MemberMethod{JsiiMethod: "addOverride", GoMethod: "AddOverride"},
 			_jsii_.MemberProperty{JsiiProperty: "algorithm", GoGetter: "Algorithm"},
 			_jsii_.MemberProperty{JsiiProperty: "algorithmInput", GoGetter: "AlgorithmInput"},
